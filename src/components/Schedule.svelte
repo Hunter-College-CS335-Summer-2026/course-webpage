@@ -745,6 +745,37 @@
 					</td>
 				</tr>
 				<tr class="md:text-md text-sm lg:text-lg">
+					<td class="border border-[#3F0157] p-3 font-semibold">07/06</td>
+					<td class="border border-[#3F0157] p-3">
+						<p>Hash Tables</p>
+						<p>Final Review</p>
+					</td>
+					<td class="border border-[#3F0157] p-3 font-semibold">
+						<p class="text-blue-700 hover:opacity-75">
+							<a href={asset('/Extras/Final_Format.pdf')} rel="noopener noreferrer" target="_blank"
+								>Final Format</a
+							>
+						</p>
+					</td>
+					<td class="border border-[#3F0157] p-3 font-semibold"></td>
+					<td class="border border-[#3F0157] p-3 font-bold">
+						<button
+							use:tooltip={{
+								content: `<div class='text-center text-[#FCB827] p-2'>
+									<div>Hashing Introduction</div>
+									<div>Associative Containers</div>
+								</div>`,
+								html: true,
+								placement: 'top',
+								offset: 15
+							}}
+							class="cursor-pointer text-[#3F0157] hover:opacity-75"
+						>
+							Quiz 8
+						</button>
+					</td>
+				</tr>
+				<tr class="md:text-md text-sm lg:text-lg">
 					<td class="border border-[#3F0157] p-3 font-semibold">07/08</td>
 					<td class="border border-[#3F0157] p-3 font-bold text-red-700">
 						<p>FINAL</p>
