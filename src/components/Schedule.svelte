@@ -727,37 +727,35 @@
 					</td>
 				</tr>
 				<tr class="md:text-md text-sm lg:text-lg">
-					<td class="border border-[#3F0157] p-3 font-semibold">07/05</td>
-					<td class="border border-[#3F0157] p-3">
-						<p>N/A</p>
-					</td>
-					<td class="border border-[#3F0157] p-3 font-semibold"></td>
-					<td class="border border-[#3F0157] p-3 font-semibold"></td>
-					<td class="border border-[#3F0157] p-3 font-bold">
-						<a
-							href={asset('/projects/Project_02.pdf')}
-							rel="noopener noreferrer"
-							target="_blank"
-							class="cursor-pointer text-[#3F0157] hover:opacity-75"
-						>
-							Project 2
-						</a>
-					</td>
-				</tr>
-				<tr class="md:text-md text-sm lg:text-lg">
 					<td class="border border-[#3F0157] p-3 font-semibold">07/06</td>
 					<td class="border border-[#3F0157] p-3">
 						<p>Hash Tables</p>
-						<p>Final Review</p>
 					</td>
 					<td class="border border-[#3F0157] p-3 font-semibold">
 						<p class="text-blue-700 hover:opacity-75">
-							<a href={asset('/Extras/Final_Format.pdf')} rel="noopener noreferrer" target="_blank"
-								>Final Format</a
+							<a
+								href={asset('/slides/11_Hash_Tables.pdf')}
+								rel="noopener noreferrer"
+								target="_blank">Hash Tables</a
 							>
 						</p>
 					</td>
-					<td class="border border-[#3F0157] p-3 font-semibold"></td>
+					<td class="border border-[#3F0157] p-3 font-semibold">
+						<p class="text-blue-700 hover:opacity-75">
+							<a
+								href="https://www.cs.usfca.edu/~galles/visualization/OpenHash.html"
+								rel="noopener noreferrer"
+								target="_blank">Chaining Visualization</a
+							>
+						</p>
+						<p class="text-blue-700 hover:opacity-75">
+							<a
+								href="https://www.cs.usfca.edu/~galles/visualization/ClosedHash.html"
+								rel="noopener noreferrer"
+								target="_blank">Probing Visualization</a
+							>
+						</p>
+					</td>
 					<td class="border border-[#3F0157] p-3 font-bold">
 						<button
 							use:tooltip={{
@@ -772,6 +770,44 @@
 							class="cursor-pointer text-[#3F0157] hover:opacity-75"
 						>
 							Quiz 8
+						</button>
+						<a
+							href={asset('/projects/Project_02.pdf')}
+							rel="noopener noreferrer"
+							target="_blank"
+							class="cursor-pointer text-[#3F0157] hover:opacity-75"
+						>
+							Project 2
+						</a>
+					</td>
+				</tr>
+				<tr class="md:text-md text-sm lg:text-lg">
+					<td class="border border-[#3F0157] p-3 font-semibold">07/07</td>
+					<td class="border border-[#3F0157] p-3">
+						<p>Final Review</p>
+					</td>
+					<td class="border border-[#3F0157] p-3 font-semibold">
+						<p class="text-blue-700 hover:opacity-75">
+							<a href={asset('/Extras/Final_Format.pdf')} rel="noopener noreferrer" target="_blank"
+								>Final Format</a
+							>
+						</p>
+					</td>
+					<td class="border border-[#3F0157] p-3 font-semibold"></td>
+					<td class="border border-[#3F0157] p-3 font-bold">
+						<button
+							use:tooltip={{
+								content: `<div class='text-center text-[#FCB827] p-2'>
+									<div>Hash Tables</div>
+									<div>Unordered Associative Containers</div>
+								</div>`,
+								html: true,
+								placement: 'top',
+								offset: 15
+							}}
+							class="cursor-pointer text-[#3F0157] hover:opacity-75"
+						>
+							Quiz 9
 						</button>
 					</td>
 				</tr>
