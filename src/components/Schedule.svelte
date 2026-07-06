@@ -535,7 +535,7 @@
 					<td class="border border-[#3F0157] p-3 font-semibold">
 						<p class="text-blue-700 hover:opacity-75">
 							<a
-								href={asset('/Extras/Midterm_Format.pdf')}
+								href={asset('/extras/Midterm_Format.pdf')}
 								rel="noopener noreferrer"
 								target="_blank">Midterm Format</a
 							>
@@ -601,7 +601,7 @@
 					<td class="border border-[#3F0157] p-3 font-semibold">
 						<p class="text-blue-700 hover:opacity-75">
 							<a
-								href={asset('/Extras/Dynamic_Programming_Practice.pdf')}
+								href={asset('/extras/Dynamic_Programming_Practice.pdf')}
 								rel="noopener noreferrer"
 								target="_blank">Practice Problems</a
 							>
@@ -771,14 +771,6 @@
 						>
 							Quiz 8
 						</button>
-						<a
-							href={asset('/projects/Project_02.pdf')}
-							rel="noopener noreferrer"
-							target="_blank"
-							class="cursor-pointer text-[#3F0157] hover:opacity-75"
-						>
-							Project 2
-						</a>
 					</td>
 				</tr>
 				<tr class="md:text-md text-sm lg:text-lg">
@@ -788,7 +780,7 @@
 					</td>
 					<td class="border border-[#3F0157] p-3 font-semibold">
 						<p class="text-blue-700 hover:opacity-75">
-							<a href={asset('/Extras/Final_Format.pdf')} rel="noopener noreferrer" target="_blank"
+							<a href={asset('/extras/Final_Format.pdf')} rel="noopener noreferrer" target="_blank"
 								>Final Format</a
 							>
 						</p>
@@ -798,8 +790,9 @@
 						<button
 							use:tooltip={{
 								content: `<div class='text-center text-[#FCB827] p-2'>
-									<div>Hash Tables</div>
-									<div>Unordered Associative Containers</div>
+									<div>Mapping function</div>
+									<div>Linear Probing (Insert)</div>
+									<div>Separate Chaining</div>
 								</div>`,
 								html: true,
 								placement: 'top',
@@ -824,6 +817,14 @@
 					</td>
 					<td class="border border-[#3F0157] p-3 font-bold text-red-700">
 						<p>FINAL</p>
+						<a
+							href={asset('/projects/Project_02.pdf')}
+							rel="noopener noreferrer"
+							target="_blank"
+							class="cursor-pointer text-[#3F0157] hover:opacity-75"
+						>
+							Project 2
+						</a>
 					</td>
 				</tr>
 			</tbody>
