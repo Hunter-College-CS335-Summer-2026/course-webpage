@@ -827,6 +827,33 @@
 						</a>
 					</td>
 				</tr>
+				<tr class="md:text-md text-sm lg:text-lg">
+					<td class="border border-[#3F0157] p-3 font-semibold">07/16</td>
+					<td class="border border-[#3F0157] p-3">
+						<p>Graph Theory</p>
+						<p>Breadth First Search</p>
+						<p>Depth First Search</p>
+					</td>
+					<td class="border border-[#3F0157] p-3 font-semibold">
+						<p class="text-blue-700 hover:opacity-75">
+							<a
+								href={asset('/slides/12_Graph_Theory.pdf')}
+								rel="noopener noreferrer"
+								target="_blank">Graph Theory</a
+							>
+						</p>
+					</td>
+					<td class="border border-[#3F0157] p-3 font-semibold">
+						<p class="text-blue-700 hover:opacity-75">
+							<a
+								href="https://www.cs.hunter.cuny.edu/~sweiss/course_materials/csci335/lecture_notes/chapter09.pdf"
+								rel="noopener noreferrer"
+								target="_blank">Reading(Optional)</a
+							>
+						</p>
+					</td>
+					<td class="border border-[#3F0157] p-3 font-bold"></td>
+				</tr>
 			</tbody>
 		</table>
 	</div>
